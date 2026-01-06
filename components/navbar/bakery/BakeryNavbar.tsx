@@ -14,33 +14,33 @@ import ProfileNavItem from "../ProfileNavItem";
 const categories = [
   {
     id: 7,
-    name: "Sweets",
-    alias: "sweets",
+    name: "Samsung",
+    alias: "samsung",
   },
   {
     id: 6,
-    name: "Snacks",
-    alias: "snacks",
+    name: "Sony",
+    alias: "sony",
   },
   {
     id: 5,
-    name: "Buiscuits",
-    alias: "biscuits",
+    name: "Panasonic",
+    alias: "panasonic",
   },
   {
     id: 4,
-    name: "Cake",
-    alias: "cake",
+    name: "TCL",
+    alias: "tcl",
   },
   {
     id: 3,
-    name: "Coockies",
-    alias: "coockies",
+    name: "LG whisen",
+    alias: "lg whisen",
   },
   {
     id: 2,
-    name: "Bread/Bun",
-    alias: "bread_bun",
+    name: "Russell Hobbs",
+    alias: "russell_hobbs",
   },
   {
     id: 1,
@@ -69,7 +69,8 @@ const BakeryNavbar = () => {
           role="general-navbar-brand-role"
           className={`${styles.ft18} ${styles.ftBold}`}
         >
-          <span className="text-warning">Sweets & Bakery</span>
+          <span className="text-warning">ELECTRON WORLD LTD</span>
+          <p className="text-white">Home of Wares</p>
         </Navbar.Brand>
 
         <Navbar.Toggle

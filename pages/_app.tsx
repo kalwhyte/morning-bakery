@@ -47,7 +47,7 @@ const MyApp = ({
   );
 
   return (
-    <SessionProvider session={session} refetchInterval={5 * 60}>
+    <SessionProvider session={session} refetchInterval={6 * 60}>
       {layoutWrapper}
     </SessionProvider>
   );

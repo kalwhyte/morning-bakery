@@ -92,7 +92,7 @@ const SignUp = () => {
             <Card.Body>
               <Row className="py-2">
                 <Col md="12">
-                  <h3 className="text-center ft-24 fw-bold">Create account</h3>
+                  <h3 className="text-center ft-24 fw-bold">Create an account with Electron World</h3>
                 </Col>
               </Row>
 

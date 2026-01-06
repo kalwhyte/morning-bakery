@@ -97,7 +97,7 @@ const Footer = () => {
                         <div className="ft-16 mb-1 text-color-b94">
                           <Link href="/products/cake">
                             <a className="text-color-b94 text-decoration-none">
-                              Cake
+                              Smart TVs
                             </a>
                           </Link>
                         </div>
@@ -115,7 +115,7 @@ const Footer = () => {
                     <div className="">
                       <div className="py-3 px-3">
                         <div className="ft-20 mb-1 text-color-a3a fw-bold">
-                          Socials
+                          Social Medias
                         </div>
                         <div className="ft-14 mt-3 mb-1 text-color-b94">
                           <ul className="nav justify-content-start">

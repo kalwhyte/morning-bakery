@@ -50,19 +50,39 @@ const ContactUs: NextPageWithLayout = () => {
     <section>
       <BaseContainer>
         <Meta
-          title={`Morning Bakery | Contact Us`}
-          content={`Best sweets and bakery items in dhaka,Bangladesh`}
+          title={`ELectron World | Contact Us`}
+          content={`Get in touch with us for any queries or support.`}
         />
         <Row className="py-5 border-bottom">
           <Col md="6">
-            <h1 className="ft-24 fw-bold text-dark">OUR CORPORATE OFFICE</h1>
+            <h1 className="ft-24 fw-bold text-dark">OUR BRANCHES</h1>
             <div className="py-2">
               <h2 className="ft-16">
                 <span className="text-color-b94" style={{ marginRight: "8px" }}>
                   <FaHome size={19} />
                 </span>
                 <span className="text-color-b94 fw-normal">
-                  Kuwati Masjid Road,Dhaka-1212,Bangladesh
+                  Shop No A07, Gostu Plaza, First Avenue, Gwarinpa, Abuja.
+                </span>
+              </h2>
+            </div>
+            <div className="py-2">
+              <h2 className="ft-16">
+                <span className="text-color-b94" style={{ marginRight: "8px" }}>
+                  <FaHome size={19} />
+                </span>
+                <span className="text-color-b94 fw-normal">
+                  Chiraz Plaza, 1st Avenue, Gwarinpa, Abuja.
+                </span>
+              </h2>
+            </div>
+            <div className="py-2">
+              <h2 className="ft-16">
+                <span className="text-color-b94" style={{ marginRight: "8px" }}>
+                  <FaHome size={19} />
+                </span>
+                <span className="text-color-b94 fw-normal">
+                  Shop No G12, Ikeja Town Square, Obafemi Awolowo Way, Ikeja, Lagos.
                 </span>
               </h2>
             </div>
@@ -71,7 +91,9 @@ const ContactUs: NextPageWithLayout = () => {
                 <span className="text-color-b94" style={{ marginRight: "8px" }}>
                   <MdOutlineAddIcCall size={19} />
                 </span>
-                <span className="text-color-b94 fw-normal">+8801712341937</span>
+                <span className="text-color-b94 fw-normal">+234 803 356 7721</span>
+                <span className="text-color-b94 fw-normal">, </span>
+                <span className="text-color-b94 fw-normal">+234 807 249 5308</span>
               </h2>
             </div>
             <div className="py-2">
@@ -80,18 +102,20 @@ const ContactUs: NextPageWithLayout = () => {
                   <MdMailOutline size={19} />
                 </span>
                 <span className="text-color-b94 fw-normal">
-                  alamin.cse15@gmail.com
+                  mark2sunny@gmail.com
                 </span>
               </h2>
             </div>
             <Row className="py-2">
               <Col md="12">
                 <h2 className="ft-24 fw-bold text-dark mt-2 mb-2">
-                  OPENING TIME
+                  SHOP OPENING TIMES
                 </h2>
+              </Col>
+              <Col md="6">
                 <h3 className="mt-2">
                   <span className="ft-16 fw-normal text-color-b94">
-                    Saturday -- Thursday : 9.00 AM- 5.00 PM
+                    Monday -- Saturday : 8.00 AM- 7.00 PM
                   </span>
                 </h3>
               </Col>
@@ -139,7 +163,7 @@ const ContactUs: NextPageWithLayout = () => {
                         <Button
                           variant="danger"
                           type="submit"
-                          className="w-100 rounded-0"
+                          className="w-100 rounded-2"
                         >
                           Send
                         </Button>
